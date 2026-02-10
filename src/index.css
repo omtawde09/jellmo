@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'sans-serif';
+
+  --color-background: #09090b;
+  /* Zinc 950 */
+  --color-foreground: #fafafa;
+  /* Zinc 50 */
+
+  --color-primary: #6366f1;
+  /* Indigo 500 */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #27272a;
+  /* Zinc 800 */
+  --color-secondary-foreground: #fafafa;
+
+  --color-muted: #27272a;
+  /* Zinc 800 */
+  --color-muted-foreground: #a1a1aa;
+  /* Zinc 400 */
+
+  --color-accent: #27272a;
+  /* Zinc 800 */
+  --color-accent-foreground: #fafafa;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #fafafa;
+
+  --color-border: #27272a;
+  /* Zinc 800 */
+  --color-input: #27272a;
+  /* Zinc 800 */
+  --color-ring: #6366f1;
+  /* Indigo 500 */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::selection {
+    @apply bg-primary/20 text-primary;
+  }
+}
