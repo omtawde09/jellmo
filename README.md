@@ -385,12 +385,6 @@ Rather than acting solely as a chatbot, Jellmo serves as an interactive window i
 
 ---
 
-# Author
-
-**Om Tawde**
-
----
-
 # License
 
 This project is intended for educational, research, and demonstration purposes unless otherwise specified by the repository owner.
